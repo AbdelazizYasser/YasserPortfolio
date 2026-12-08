@@ -477,13 +477,13 @@ const contactPageData = {
   addressSection: {
     title: "Address",
     subtitle:
-      "El Eulma, Setif, Algeria - 19001",
+      "Lees, Ottawa, Ontario",
     avatar_image_path: "address_image.svg",
-    location_map_link: "https://goo.gl/maps/AT9HwLdEiZjWUR9QA",
+    location_map_link: "https://maps.app.goo.gl/jRk9J9mp4FmSmD389",
   },
   phoneSection: {
     title: "Phone Number",
-    subtitle: "+213 556901541",
+    subtitle: "+1(343)2021448",
   },
 };
 
