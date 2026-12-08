@@ -483,7 +483,7 @@ const contactPageData = {
   },
   phoneSection: {
     title: "Phone Number",
-    subtitle: "+1(343)2021448",
+    subtitle: "+1-343-2021448",
   },
 };
 
